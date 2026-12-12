@@ -52,51 +52,24 @@ a:focus-visible {
   flex-wrap: wrap;
 }
 
-.name {
+.brand {
+  flex: 1 1 420px;
+  max-width: 620px;
+}
+
+.wordmark {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.wordmark-heading {
   margin: 0;
-  font-family: "Jura", sans-serif;
-  font-weight: 500;
-  line-height: 1;
-}
-
-.name-main {
-  display: block;
-  font-size: clamp(3rem, 10vw, 6.5rem);
-  letter-spacing: 0.18em;
-}
-
-.name-sub {
-  display: block;
-  margin-top: 0.4em;
-  font-size: clamp(1.6rem, 5vw, 3.2rem);
-  letter-spacing: 0.17em;
-  color: var(--teal);
-}
-
-.tagline {
-  margin: 0.6em 0 0;
-  font-family: "Open Sans", sans-serif;
-  font-size: clamp(1.2rem, 3.4vw, 2.2rem);
-  letter-spacing: 0.14em;
-}
-
-.person {
-  margin: 1.8em 0 0;
-  font-family: "Open Sans", sans-serif;
-  font-size: clamp(1.2rem, 3.4vw, 2.2rem);
-  letter-spacing: 0.18em;
-}
-
-.divider {
-  font-size: 0.6em;
-  vertical-align: 0.25em;
-  margin: 0 0.3em;
 }
 
 .maze {
   width: clamp(200px, 30vw, 330px);
   height: auto;
-  color: var(--maze);
   flex-shrink: 0;
 }
 
